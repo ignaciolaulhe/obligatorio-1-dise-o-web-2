@@ -1,0 +1,586 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "PT Sans", sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+nav{
+    display: none;
+}
+
+header{
+    padding: 1.1em;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(133, 101, 163);
+    align-items: center;
+}
+
+#hamburgruesa2{
+    display: none;
+}
+
+#logo img{
+    width: 70px;
+}
+
+#hamburgruesa img{
+    height: 50px;
+    align-items: center;
+}
+
+#banner{
+    background-image: url(imagenes/704_1080x.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 750px;
+    background-position: left;
+    text-align: left;
+}
+
+#banner h1{
+    font-size: 2.4em;
+    padding-left: 0.3em;
+    color: rgb(255, 0, 242);
+}
+
+#banner p{
+    padding-left: 0.3em;
+    font-size: 1.5em;
+    color: rgb(255, 0, 0);
+    font-weight: bold;
+    width: 60%;
+}
+
+#banner a{
+    font-size: 1em;
+    color: black;
+    background-color: rgb(75, 183, 174);
+    font-weight: bold;
+    padding: 1.1em 2.0em;
+    border-radius: 20px;
+    display: inline-block;
+    margin-left: 0.4em;
+}
+
+#presentacion{
+    padding-top: 500px;
+}
+
+#spandam{
+    font-weight: bold;
+    color: rgb(255, 0, 0);
+    font-size: 1.4em;
+}
+
+#sexto{
+    display: none;
+}
+
+#productos{
+    background-color: rgb(65, 217, 228);
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8em;
+    padding-left: 1em;
+    padding-top: 1.5em;
+    padding-bottom: 2em;
+}
+
+#productos article{
+    background-color: rgb(185, 29, 29);
+    color: beige;
+    padding: 1em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8em;
+    text-align: left;
+    width: 45%;
+    border-radius: 20px;
+}
+
+#quinto{
+    background-color: rgb(185, 29, 29);
+    color: beige;
+    text-align: left;
+    border-radius: 20px;
+    width: 91%;
+}
+
+#quinto article{
+    width: 100%;
+}
+
+#productos p{
+    font-size: 0.9em;
+    line-height: 1.4em;
+}
+
+#productos a{
+    background-color: blueviolet;
+    color: white;
+    border-radius: 35px;
+    padding: 0.3em 0.5em;
+    transition: 0.3s;
+    font-size: 1.3em;
+}
+
+#productos img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 1em;
+}
+
+h2{
+    padding: 0.6em 1em;
+    color: blue;
+    background-color: rgb(69, 100, 100);
+}
+
+#productos h3{
+    font-size: 1.7em;
+    color: black;
+    padding: 0em;
+}
+
+#imagenessetup{
+    background-color: rgb(65, 217, 228);
+    padding-bottom: 4em;
+}
+
+#imagenessetup img{
+    width: 90%;
+    padding: 0.4em 0.2em;
+    border-radius: 1em;
+    display: block;
+    margin: 0 auto;
+}
+
+#imagenconsejos{
+    display: none;
+}
+
+.cajastexto{
+    padding: 2em 1em;
+    width: 90%;
+    padding-left: 1em;
+    font-size: 1.3em;
+    font-weight: bold;
+    background-color: rgb(123, 101, 143);
+    margin: 0 auto;
+    border-radius: 10px;
+    border: 1.5px solid black;
+    display: flex;
+    flex-direction: column;
+    margin-top: 1.3em;
+    box-shadow: 4px 4px 10px 1px;
+}
+
+#cajas{
+    background-color: rgb(65, 217, 228);
+    padding-top: 0.4em;
+    padding-bottom: 5em;
+}
+
+footer{
+    background-color: rgb(65, 217, 228);
+    height: 10em;
+    align-items: center;
+}
+
+footer img{
+    height: 50px;
+    padding: 0.3em;
+    background-color: aliceblue;
+    border: 1.5px solid orange;
+}
+
+#footerfooter{
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    padding-left: 1em;
+    align-items: center;
+    padding-top: 5em;
+}
+
+#divfooter{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+hr{
+    border: 1px solid black;
+    width: 90%;
+    margin: 0 auto;
+}
+
+footer section{
+    display: flex;
+    padding-right: 1em;
+    padding-top: 5em;
+}
+
+#comprar{
+    background-color: black;
+    color: aqua;
+}
+
+#comprar:hover{
+    background-color: blueviolet;
+    transition: 0.3s;
+}
+
+#vermas:hover{
+    background-color: blueviolet;
+    transition: 0.3s
+}
+
+nav a:hover{
+    background-color: aquamarine;
+    transition: 0.3s;
+}
+
+#productos a:hover{
+    color: black;
+    transition: 0.3s;
+}
+
+#lacuarta{
+    display: none;
+}
+
+#ylaquinta{
+    display: none;
+}
+
+h4{
+ font-size: 1.5em;
+ color: rgb(83, 8, 153);
+}
+
+#creditos{
+    font-size: 1em;
+    background-color: rgb(8, 196, 133);
+    border-radius: 3px;
+}
+
+
+#creditosp{
+    font-size: 1.5em;
+    color: azure;
+    text-align: center;
+    background-color: rgb(44, 23, 63);
+    height: 1280px;
+    padding: 0.5em;
+}
+
+#creditosp p{
+    width: 50%;
+    margin: 0 auto;
+    padding: 1em;
+}
+
+@media all and (min-width:768px){
+    #presentacion{
+        width: 75%;
+        padding-left: 3em;
+        padding-top: 450px;
+        font-size: 1.1em;
+        line-height: 2.em;
+    }
+
+    nav{
+        display: block;
+    }
+
+    nav a{
+        display: inline-block;
+        background-color: aqua;
+        border-radius: 30px;
+        font-size: 1.4em;
+        padding: 0.3em;
+        font-weight: bold;
+        margin-left: 5px;
+    }
+
+    header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+    #productos article{
+    background-color: rgb(185, 29, 29);
+    color: beige;
+    padding: 1em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8em;
+    width: 30%;
+    border-radius: 20px;
+    text-align: left;
+    }
+
+    #productos{
+    background-color: rgb(65, 217, 228);
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 1.5em;
+    padding-bottom: 2em;
+    justify-content: center;
+    }
+
+    #quinto{
+    background-color: rgb(185, 29, 29);
+    color: beige;
+    text-align: left;
+    border-radius: 20px;
+    width: 61%;
+    }
+
+    #quinto article{
+    width: 100%;
+    }
+
+
+
+    #imagenessetup{
+    background-color: rgb(65, 217, 228);
+    padding-bottom: 2em;
+    }
+
+    #imagenessetup div{
+        display: flex;
+    }
+
+    #imagenessetup img{
+    width: 32%;
+    padding: 0.5em 0.2em;
+    border-radius: 1em;
+    margin: 0 auto;
+    padding-top: 2em;
+
+    }
+
+
+    #lacuarta{
+        display: block;
+    }
+
+    #lacuarta article{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    width: 30%;
+    }
+
+    #ylaquinta{
+    width: 60%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    }   
+
+    h4{
+        font-size: 1.4em;
+        color: rgb(83, 8, 153);
+    }
+    
+    .cajastexto{
+    font-size: 1em;
+    font-weight: bold;
+    background-color: rgb(123, 101, 143);
+    border-radius: 10px;
+    border: 1.5px solid black;
+    box-shadow: 4px 4px 10px 1px;
+    padding: 1em;
+    display: flex;
+    width: 30%;
+    margin: 0;
+    }
+
+    #cajas{
+    background-color: rgb(65, 217, 228);
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 1.5em;
+    padding-bottom: 2em;
+    justify-content: center;
+    gap: 1em;
+    }
+
+    #abajo{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 0 auto;
+        gap: 1.3em;
+    }
+
+    #hamburgruesa{
+        display: none;
+    }
+
+    #hamburgruesa2 img{
+        height: 50px;
+        align-items: center;
+    }
+
+    #hamburgruesa2{
+        display: block;
+    }
+
+    #creditos{
+        font-size: 1.3em;
+        background-color: rgb(8, 196, 133);
+        border-radius: 3px;
+    }
+}
+
+
+
+
+@media all and (min-width:1200px){
+
+    #hamburgruesa2 img{
+        display: block;
+        height: 50px;
+        align-items: center;
+    }
+
+        #presentacion{
+        width: 75%;
+        padding-left: 8em;
+        padding-top: 360px;
+        font-size: 1.5em;
+    }
+
+    #productos article{
+    background-color: rgb(185, 29, 29);
+    color: beige;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8em;
+    text-align: left;
+    width: 18%;
+    border-radius: 20px;
+    }
+
+    #quinto{
+    background-color: rgb(185, 29, 29);
+    color: beige;
+    text-align: left;
+    border-radius: 20px;
+    width: 36%;
+    }
+
+    #quinto article{
+    width: 100%;
+    }
+
+    #sexto{
+        display: block;
+        width: 36%;
+        justify-content: center;
+    }
+
+    #sexto article{
+    width: 100%;
+    }
+
+    #productos{
+    background-color: rgb(65, 217, 228);
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 1.5em;
+    padding-bottom: 2em;
+    justify-content: center;
+    }
+    
+    #imagenessetup img{
+    height: 340px;
+    padding: 0.5em 0.2em;
+    border-radius: 1em;
+    margin: 0 auto;
+    padding-top: 2em;
+    }
+
+    #imagenconsejos{
+    display: block;
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    }
+
+    #lacuarta{
+    display: block;
+    }
+
+    #lacuarta article{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    width: 50%;
+    }
+
+    #ylaquinta{
+    width: 40%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    }   
+
+    h4{
+        font-size: 1.4em;
+        color: rgb(83, 8, 153);
+    }
+    
+    .cajastexto{
+    font-size: 1em;
+    font-weight: bold;
+    background-color: rgb(123, 101, 143);
+    border-radius: 10px;
+    border: 1.5px solid black;
+    box-shadow: 4px 4px 10px 1px;
+    padding: 1em;
+    display: flex;
+    width: 20%;
+    margin: 0;
+    }
+
+    #cajas{
+    background-color: rgb(65, 217, 228);
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 1.5em;
+    padding-bottom: 2em;
+    justify-content: center;
+    gap: 1em;
+    }
+
+    #abajo{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 0 auto;
+        gap: 1.3em;
+    }
+
+    #creditos{
+        font-size: 1.6em;
+        background-color: rgb(8, 196, 133);
+        border-radius: 3px;
+    }
+    
+}
